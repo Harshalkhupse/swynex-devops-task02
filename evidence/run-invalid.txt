@@ -1,0 +1,3 @@
+VALIDATION FAILED:
+ - Record 1: Invalid stage 'unknown_stage'
+ - Record 1: duration_seconds must be > 0, got '-15'

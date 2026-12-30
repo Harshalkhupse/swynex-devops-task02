@@ -1,0 +1,2 @@
+VALIDATION FAILED:
+ - ERROR: Input must be a non-empty JSON list

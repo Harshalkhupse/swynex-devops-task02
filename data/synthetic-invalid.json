@@ -1,0 +1,9 @@
+[
+  {
+    "run_id": "RUN-9999",
+    "stage": "unknown_stage",
+    "status": "open",
+    "duration_seconds": -15,
+    "version": "Version 1"
+  }
+]
